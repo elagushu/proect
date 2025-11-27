@@ -24,7 +24,7 @@ public partial class progress : ContentPage
         }
 
         // Обновляем отображение сохраненных данных
-        UpdateSavedDataDisplay();
+        UpdateSavedDataDisplay(); //Ааа
     }
 
     // Обновление отображения сохраненных данных

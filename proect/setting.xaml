@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="proect.NewPage1"
+             Title="Настройки">
+    <ScrollView>
+        <VerticalStackLayout Padding="30" HorizontalOptions="Center">
+            <Label Text="Ваши параметры:" FontSize="24"/>
+
+            <Label Text="Имя:" FontSize="24" TextColor="Blue" HorizontalOptions="Start"/>
+            <Entry x:Name="NameEntry" 
+                   Placeholder="Введите ваше имя" 
+                   TextChanged="OnNameTextChanged"/>
+
+            <Label Text="Рост:" FontSize="24" TextColor="Blue" HorizontalOptions="Start"/>
+            <Entry x:Name="HeightEntry" 
+                   Placeholder="Введите ваш рост" 
+                   Keyboard="Numeric"
+                   TextChanged="OnHeightTextChanged"/>
+
+            <Label Text="Вес:" FontSize="24" TextColor="Blue" HorizontalOptions="Start"/>
+            <Entry x:Name="WeightEntry" 
+                   Placeholder="Введите ваш вес" 
+                   Keyboard="Numeric"
+                   TextChanged="OnWeightTextChanged"/>
+
+            <Label Text="Возраст:" FontSize="24" TextColor="Blue" HorizontalOptions="Start"/>
+            <Entry x:Name="AgeEntry" 
+                   Placeholder="Введите ваш возраст" 
+                   Keyboard="Numeric"
+                   TextChanged="OnAgeTextChanged"/>
+
+            <!-- Новые поля для физических показателей -->
+            <Label Text="Максимальные показатели:" FontSize="24" TextColor="Blue" HorizontalOptions="Start" Margin="0,20,0,0"/>
+
+            <Label Text="Отжимания:" FontSize="20" TextColor="Green" HorizontalOptions="Start"/>
+            <Entry x:Name="PushupsEntry" 
+                   Placeholder="Макс. количество отжиманий" 
+                   Keyboard="Numeric"
+                   TextChanged="OnPushupsTextChanged"/>
+
+            <Label Text="Подтягивания:" FontSize="20" TextColor="Green" HorizontalOptions="Start"/>
+            <Entry x:Name="PullupsEntry" 
+                   Placeholder="Макс. количество подтягиваний" 
+                   Keyboard="Numeric"
+                   TextChanged="OnPullupsTextChanged"/>
+
+            <Label Text="Приседания:" FontSize="20" TextColor="Green" HorizontalOptions="Start"/>
+            <Entry x:Name="SquatsEntry" 
+                   Placeholder="Макс. количество приседаний" 
+                   Keyboard="Numeric"
+                   TextChanged="OnSquatsTextChanged"/>
+
+            <Button Text="Сохранить" TextColor="Black" Clicked="OnSaveClicked" Margin="0,20,0,0"/>
+            <Label x:Name="LableSetting" FontSize="18" TextColor="Red"/>
+
+            <Button Text="Назад в главное меню" Clicked="ongoback"/>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>
